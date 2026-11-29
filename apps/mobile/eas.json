@@ -38,6 +38,12 @@
       "autoIncrement": true,
       "environment": "production",
       "channel": "production"
+    },
+    "preview-device": {
+      "extends": "preview",
+      "ios": {
+        "simulator": false
+      }
     }
   },
   "submit": {}
