@@ -1,0 +1,50 @@
+{
+  "$schema": "./tools/mobile/schemas/mobile.config.schema.json",
+  "schemaVersion": "1.0",
+  "name": "OneCard",
+  "kind": "expo",
+  "appRoot": "apps/mobile",
+  "repository": "mihirkavi/OneCard",
+  "expo": {
+    "slug": "onecard"
+  },
+  "ios": {
+    "bundleId": "com.onecard.app"
+  },
+  "android": {
+    "package": "com.onecard.app",
+    "playTrack": "internal"
+  },
+  "environments": {
+    "development": {
+      "easEnvironment": "development",
+      "buildProfile": "development",
+      "distribution": "simulator"
+    },
+    "preview": {
+      "easEnvironment": "preview",
+      "buildProfile": "preview",
+      "updateChannel": "preview",
+      "distribution": "internal"
+    },
+    "staging": {
+      "easEnvironment": "production",
+      "buildProfile": "production",
+      "updateChannel": "staging",
+      "distribution": "testflight"
+    },
+    "production": {
+      "easEnvironment": "production",
+      "buildProfile": "production",
+      "updateChannel": "production",
+      "distribution": "store",
+      "protected": true
+    }
+  },
+  "tests": {
+    "e2eFlows": ".maestro"
+  },
+  "monitoring": {
+    "provider": "app-store-connect"
+  }
+}

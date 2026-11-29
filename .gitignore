@@ -25,3 +25,8 @@ ENV/
 .local/
 *.log
 .cache/
+
+# mobile-infra local state and agent output
+.mobile/
+.env.eas-simulator
+agent-output/
