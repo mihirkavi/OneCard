@@ -2,10 +2,15 @@
   "expo": {
     "name": "OneCard",
     "slug": "onecard",
+    "owner": "mihirkavishwar",
+    "description": "Stop guessing which card to swipe: say where you are shopping and OneCard names the credit card that earns the most rewards.",
+    "githubUrl": "https://github.com/mihirkavi/OneCard",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.onecard.app"
@@ -17,6 +22,7 @@
       "eas": {
         "projectId": "3c9a8925-65f7-44b4-9ead-c904b889e05e"
       }
-    }
+    },
+    "icon": "./assets/icon.png"
   }
 }
